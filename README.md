@@ -13,7 +13,7 @@ I build full-stack systems and automations that turn manual business processes i
 ### Featured projects
 
 **[SupplyFlow](https://github.com/paulocolugnati/supplyflow)**: a multi-company B2B CRM for food distributors. Every role has a discount limit, quotes above it wait for a manager's approval, customers accept quotes from their phone, and the owner gets repurchase alerts.
-[Live demo](https://supplyflow-dxl1.onrender.com) · [Video](https://youtu.be/nsJty3MG6G8) · `Python` `Flask` `SQLite`
+[Live demo](https://supplyflow-fawn.vercel.app) · [Video](https://youtu.be/nsJty3MG6G8) · `Python` `Flask` `PostgreSQL`
 
 **XandyVamp**: a micro-SaaS for Brazilian delivery riders in Ireland, with Stripe subscriptions, a real-time safety map and a gamified score system.
 `React` `Supabase` `PostGIS` `Stripe`
